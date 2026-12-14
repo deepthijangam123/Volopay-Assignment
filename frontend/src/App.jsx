@@ -2,8 +2,7 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 
-const API_URL = 'http://localhost:5000/api/appointments'
-
+const API_URL = 'https://appoint-ease-api-9k2b.onrender.com/api/appointments'
 function App() {
   const [appointments, setAppointments] = useState([])
   const [loading, setLoading] = useState(true)
